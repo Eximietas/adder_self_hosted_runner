@@ -4,7 +4,7 @@ input wire b,
 output reg sum);
 
 
-assign sum=a+b
+assign sum=a+b;
 endmodule
 //abc
 //def
